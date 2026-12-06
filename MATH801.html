@@ -2842,6 +2842,21 @@
         <!-- PHẦN 6: XÁC NHẬN ĐÃ NỘP BÀI (KHÔNG HIỂN THỊ ĐIỂM / ĐÁP ÁN / XEM LẠI) -->
         <div id="section-6" class="section-card hidden">
             <img src="logo.png" alt="Logo" class="section123-logo">
+             <h2>KẾT QUẢ BÀI THI</h2>
+            <div id="summary-candidate-info" class="ticket-card" style="margin-top: 15px;">
+                <div class="ticket-grid">
+                    <div class="ticket-item"><span>Họ và tên:</span> <span id="summary-fullname">--</span></div>
+                    <div class="ticket-item"><span>Hội đồng thi:</span> <span id="summary-hoidong">--</span></div>
+                    <div class="ticket-item"><span>Số báo danh:</span> <span id="summary-sbd">--</span></div>
+                    <div class="ticket-item"><span>Ngôi trường đang theo học:</span> <span id="summary-truong">--</span></div>
+                    <div class="ticket-item"><span>Giới tính:</span> <span id="summary-gioitinh">--</span></div>
+                    <div class="ticket-item"><span>Sở Giáo dục và Đào tạo:</span> <span id="summary-sogd">--</span></div>
+                    <div class="ticket-item"><span>Điểm thi:</span> <span id="summary-diemthi">--</span></div>
+                    <div class="ticket-item"><span>Phòng thi:</span> <span id="summary-phongthi">--</span></div>
+                    <div class="ticket-item"><span>Ngày sinh:</span> <span id="summary-ngaysinh">--</span></div>
+                    <div class="ticket-item"><span>Nơi sinh:</span> <span id="summary-noisinh">--</span></div>
+                </div>
+            </div>
             <h2>ĐÃ NỘP BÀI THI</h2>
             <p id="submitted-message" style="margin: 20px 0; font-size: 1.1rem; line-height: 1.6; text-align: center;">Bài trắc nghiệm đã được nộp thành công. Nội dung tự luận không được gửi lên máy chủ; vui lòng làm theo hướng dẫn của giáo viên đối với phần tự luận.</p>
             <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
@@ -3225,7 +3240,7 @@
     {
         id: 23,
         part: 1,
-        question: `<p style="text-align: justify; margin-top: 0!important; line-height: 1.6;"><img src="C23.png" style = "float: right; width: 100px !important; height: auto !important; margin-left: 15px; margin-bottom: 10px;" />Trong một dự án nghiên cứu năng lượng tái tạo, hai tấm pin mặt trời hình vuông cùng loại có định mức phát điện là \\(2\\text{ W}\\) trên mỗi \\(\\text{dm}^2\\) diện tích bề mặt. Biết chiều dài khung nhôm viền quanh bốn cạnh của tấm pin lớn nhiều hơn tấm pin nhỏ là \\(16\\text{ dm}\\) và công suất phát điện của tấm pin lớn nhiều hơn tấm pin nhỏ là \\(128\\text{ W}\\). Độ dài cạnh của tấm pin mặt trời lớn hơn là`,
+        question: `<p style="text-align: justify; margin-top: 0!important; line-height: 1.6;"><img src="C23.png" style = "float: right; width: 300px !important; height: auto !important; margin-left: 15px; margin-bottom: 10px;" />Trong một dự án nghiên cứu năng lượng tái tạo, hai tấm pin mặt trời hình vuông cùng loại có định mức phát điện là \\(2\\text{ W}\\) trên mỗi \\(\\text{dm}^2\\) diện tích bề mặt. Biết chiều dài khung nhôm viền quanh bốn cạnh của tấm pin lớn nhiều hơn tấm pin nhỏ là \\(16\\text{ dm}\\) và công suất phát điện của tấm pin lớn nhiều hơn tấm pin nhỏ là \\(128\\text{ W}\\). Độ dài cạnh của tấm pin mặt trời lớn hơn là`,
         options: [
             "\\(6\\text{ dm}\\)",
             "\\(8\\text{ dm}\\)",
@@ -3238,14 +3253,14 @@
     {
         id: 24,
         part: 1,
-        question: `Cho hình bình hành \\(ABCD\\) có \\(AB = 15\\text{ cm}\\) và \\(AD = 9\\text{ cm}\\). Tia phân giác của góc \\(A\\) cắt cạnh \\(CD\\) tại \\(E\\), tia phân giác của góc \\(B\\) cắt cạnh \\(CD\\) tại \\(F\\). Độ dài đoạn thẳng \\(EF\\) bằng`,
+        question: `Cho hình bình hành \\(ABCD\\) có \\(AB = 15\\text{ cm}\\) và \\(AD = 9\text{ cm}\\). Tia phân giác của góc \\(A\\) cắt cạnh \\(CD\\) tại \\(E\\), tia phân giác của góc \\(B\\) cắt cạnh \\(CD\\) tại \\(F\\). Độ dài đoạn thẳng \\(EF\\) bằng`,
         options: [
-            "\\(3\\text{ cm}\\)",
-            "\\(5\\text{ cm}\\)",
-            "\\(6\\text{ cm}\\)",
-            "\\(9\\text{ cm}\\)"
+            "\\(27\\text{ cm}\\)",
+            "\\(36\\text{ cm}\\)",
+            "\\(45\\text{ cm}\\)",
+            "\\(54\\text{ cm}\\)"
         ],
-        correctAnswer: 0,
+        correctAnswer: 3,
         score: 0.25
     },
     {
@@ -5370,6 +5385,16 @@
             showSubmittedScreen(false);
         }
 
+        // Điền thông tin thí sinh vào Section 6 từ candidateInfo (dùng textContent, không dùng innerHTML)
+        function renderSummaryCandidateInfo() {
+            const info = (typeof candidateInfo === "object" && candidateInfo) ? candidateInfo : {};
+            const keys = ["fullname", "hoidong", "sbd", "truong", "gioitinh", "sogd", "diemthi", "phongthi", "ngaysinh", "noisinh"];
+            keys.forEach(function (key) {
+                const el = document.getElementById("summary-" + key);
+                if (el) el.textContent = info[key] || "--";
+            });
+        }
+
         // Màn hình xác nhận trung tính (section-6). isPendingSend = true khi bài chưa được máy chủ xác nhận.
         function showSubmittedScreen(isPendingSend) {
             isSubmitted = true;
@@ -5394,6 +5419,7 @@
             if (essayNote) essayNote.classList.toggle("hidden", urlOk || isPendingSend);
 
             if (!isPendingSend) { try { localStorage.removeItem(STORAGE_KEY); } catch (e) { /* bỏ qua */ } }
+            try { renderSummaryCandidateInfo(); } catch (e) { console.error("Lỗi hiển thị thông tin thí sinh ở Section 6:", e); }
             goToSection(6);
         }
 
