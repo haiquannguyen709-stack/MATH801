@@ -2967,7 +2967,7 @@ const part1Questions = [
     {
         id: 2,
         part: 1,
-        question: `Khai triển hằng đẳng thức \\((x - 2)^3\\), ta được kết quả là`,
+        question: `Khai triển biểu thức \\((x - 2)^3\\), ta được kết quả là`,
         options: [
             "\\(x^3 - 6x^2 + 12x + 8\\).",
             "\\(x^3 - 2x^2 + 4x - 8\\).",
@@ -2980,7 +2980,7 @@ const part1Questions = [
     {
         id: 3,
         part: 1,
-        question: `Cho tam giác \\(ABC\\), điểm \\(D\\) thuộc cạnh \\(AB\\) và điểm \\(E\\) thuộc cạnh \\(AC\\) (\\(D\\) khác \\(A, B\\); \\(E\\) khác \\(A, C\\)). Theo định lí Thalès đảo, điều kiện nào sau đây đủ để kết luận \\(DE \\parallel BC\\)?`,
+        question: `Cho tam giác \\(ABC\\), điểm \\(D\\) thuộc cạnh \\(AB\\) và điểm \\(E\\) thuộc cạnh \\(AC\\) (\\(D\\) khác \\(A, B\\); \\(E\\) khác \\(A, C\\)). Theo định lí Thalès đảo, điều kiện nào sau đây đủ để kết luận \\(DE \\mathrel{/\\mkern-5mu/} BC\\)?`,
         options: [
             "\\(\\dfrac{AD}{DB} = \\dfrac{AE}{EC}\\).",
             "\\(\\dfrac{AD}{AB} = \\dfrac{AE}{EC}\\).",
@@ -2993,7 +2993,7 @@ const part1Questions = [
     {
         id: 4,
         part: 1,
-        question: `Rút gọn biểu thức \\(E = (8x^3y^2 - 12x^2y^3 + 4x^2y) : (4x^2y) - y(2x - y)\\) (với \\(x \\neq 0, y \\neq 0\\)), ta được kết quả là`,
+        question: `Rút gọn biểu thức \\(E = \\dfrac{8x^3y^2 - 12x^2y^3 + 4x^2y}{4x^2y} - y(2x - y)\\) (với \\(x \\neq 0, y \\neq 0\\)), ta được kết quả là`,
         options: [
             "\\(-4y^2 + 1\\).",
             "\\(-2y^2\\).",
@@ -3045,12 +3045,12 @@ const part1Questions = [
     {
         id: 8,
         part: 1,
-        question: `Giá trị của \\(x\\) thỏa mãn đẳng thức \\((x - 2)(x^2 + 2x + 4) - x(x^2 - 4) = 12\\) là`,
+        question: `Cho biểu thức \\(P = x(mx^2 - 3) - (2x - 1)(4x^2 + 2x + 1) + 3x\\) (với \\(m\\) là hằng số). Biết giá trị của biểu thức \\(P\\) không phụ thuộc vào giá trị của biến \\(x\\), khi đó giá trị của \\(m\\) và giá trị của \\(P\\) lần lượt là`,
         options: [
-            "\\(-5\\).",
-            "\\(1\\).",
-            "\\(5\\).",
-            "\\(4\\)."
+            "\\(m = 2\\) và \\(P = -1\\).",
+            "\\(m = 2\\) và \\(P = 1\\).",
+            "\\(m = 8\\) và \\(P = 1\\).",
+            "\\(m = 8\\) và \\(P = -1\\)."
         ],
         correctAnswer: 2,
         score: 0.25
@@ -3058,12 +3058,12 @@ const part1Questions = [
     {
         id: 9,
         part: 1,
-        question: `Khẳng định nào sau đây luôn đúng với mọi hình thoi?`,
+        question: `Trong các khẳng định sau đây, khẳng định nào là đúng?`,
         options: [
-            "Hai đường chéo bằng nhau và cắt nhau tại trung điểm của mỗi đường.",
-            "Hai đường chéo vuông góc với nhau và cắt nhau tại trung điểm của mỗi đường.",
-            "Hai đường chéo bằng nhau và vuông góc với nhau.",
-            "Hai đường chéo bằng nhau và là các đường phân giác của các góc."
+            "Tứ giác có hai đường chéo vuông góc với nhau và bằng nhau là hình thoi.",
+            "Hình bình hành có một đường chéo là đường phân giác của một góc là hình thoi.",
+            "Hình thang cân có hai đường chéo vuông góc với nhau là hình thoi.",
+            "Tứ giác có một đường chéo là đường phân giác của hai góc đối là hình thoi."
         ],
         correctAnswer: 1,
         score: 0.25
@@ -3089,7 +3089,7 @@ const part1Questions = [
             "Số học sinh đi xe đạp của khối 7 nhiều hơn khối 8 vì \\(45\\% > 40\\%\\).",
             "Số học sinh được gia đình đưa đón của hai khối bằng nhau vì đều chiếm \\(15\\%\\).",
             "Tỉ lệ học sinh đi xe đạp tính chung cho cả hai khối là \\(42,5\\%\\).",
-            "Khối 8 có nhiều học sinh đi xe đạp hơn khối 7 và tổng hai khối là \\(228\\) em."
+            "Khối 8 có nhiều học sinh đi xe đạp hơn khối 7."
         ],
         correctAnswer: 3,
         score: 0.25
@@ -3149,12 +3149,12 @@ const part1Questions = [
     {
         id: 16,
         part: 1,
-        question: `<p style="text-align: justify; margin-top: 0!important; line-height: 1.6;"><img src="C16.png" style="float: right; width: 150px !important; height: auto !important; margin-left: 15px; margin-bottom: 10px;" />Một tấm bo mạch điện tử hình chữ nhật có chiều dài là \\((2x + 5)\\text{ cm}\\) và chiều rộng là \\((x + 3)\\text{ cm}\\) (với \\(x > 1\\)). Trên bề mặt bo mạch, người ta lắp đặt một mô-đun pin hình chữ nhật có chiều dài là \\((x + 2)\\text{ cm}\\) và chiều rộng là \\((x - 1)\\text{ cm}\\), phần diện tích còn lại dùng để bố trí các linh kiện khác. Biểu thức biểu diễn diện tích phần bo mạch còn lại (tính theo \\(\\text{cm}^2\\)) là</p>`,
+        question: `Một đại lí điện máy cần nhập đủ \\(960\\) chiếc máy lọc nước trong một năm, chia thành nhiều đợt nhập có số lượng như nhau. Biết chi phí vận chuyển mỗi đợt là \\(3\\) triệu đồng; tiền thuê kho cả năm được tính theo sức chứa bằng đúng số máy của một đợt nhập với mức \\(200\\) nghìn đồng/chiếc; ngoài ra đại lí còn phải trả phí bảo hiểm kho cố định là \\(6\\) triệu đồng/năm. Tổng chi phí kho vận cả năm nhỏ nhất mà đại lí phải trả là`,
         options: [
-            "\\(x^2 + 10x + 17\\).",
-            "\\(x^2 + 10x + 13\\).",
-            "\\(x^2 + 12x + 13\\).",
-            "\\(x^2 + 12x + 17\\)."
+            "\\(54\\) triệu đồng.",
+            "\\(48\\) triệu đồng.",
+            "\\(58\\) triệu đồng.",
+            "\\(30\\) triệu đồng."
         ],
         correctAnswer: 0,
         score: 0.25
@@ -3188,12 +3188,12 @@ const part1Questions = [
     {
         id: 19,
         part: 1,
-        question: `Cho đa thức \\(P = 3x^2y^3 - 8x^4y^2 + 5xy^3 - 2x^2 + 7\\). Bậc của đa thức \\(P\\) là bao nhiêu?`,
+        question: `Biểu thức nào sau đây là đơn thức đồng dạng với đơn thức \\(-3x^2y\\)?`,
         options: [
-            "\\(4\\).",
-            "\\(5\\).",
-            "\\(6\\).",
-            "\\(8\\)."
+            "\\(-3xy^2\\).",
+            "\\(0x^2y\\).",
+            "\\(\\dfrac{1}{2}yx^2\\).",
+            "\\(\\dfrac{-3x^2}{y}\\)."
         ],
         correctAnswer: 2,
         score: 0.25
@@ -3201,7 +3201,7 @@ const part1Questions = [
     {
         id: 20,
         part: 1,
-        question: `Cho hình thang cân \\(ABCD\\) có hai đáy là \\(AB\\) và \\(CD\\) (\\(AB \\parallel CD\\)). Biết \\(\\widehat{A} = 110^\\circ\\), số đo của \\(\\widehat{B}\\) và \\(\\widehat{D}\\) lần lượt là`,
+        question: `Cho hình thang cân \\(ABCD\\) có hai đáy là \\(AB\\) và \\(CD\\) (\\(AB \\mathrel{/\\mkern-5mu/} CD\\)). Biết \\(\\widehat{A} = 110^\\circ\\), số đo của \\(\\widehat{B}\\) và \\(\\widehat{D}\\) lần lượt là`,
         options: [
             "\\(110^\\circ\\) và \\(70^\\circ\\).",
             "\\(70^\\circ\\) và \\(110^\\circ\\).",
@@ -3240,14 +3240,14 @@ const part1Questions = [
     {
         id: 23,
         part: 1,
-        question: `<p style="text-align: justify; margin-top: 0!important; line-height: 1.6;"><img src="C23.png" style="float: right; width: 300px !important; height: auto !important; margin-left: 15px; margin-bottom: 10px;" />Trong một dự án nghiên cứu năng lượng tái tạo, hai tấm pin mặt trời hình vuông cùng loại có định mức phát điện là \\(2\\text{ W}\\) trên mỗi \\(\\text{dm}^2\\) diện tích bề mặt. Biết chiều dài khung nhôm viền quanh bốn cạnh của tấm pin lớn nhiều hơn tấm pin nhỏ là \\(16\\text{ dm}\\) và công suất phát điện của tấm pin lớn nhiều hơn tấm pin nhỏ là \\(128\\text{ W}\\). Độ dài cạnh của tấm pin mặt trời lớn hơn là</p>`,
+        question: `<p style="text-align: justify; margin-top: 0!important; line-height: 1.6;"><img src="C23.png" style="float: right; width: 200px !important; height: auto !important; margin-left: 15px; margin-bottom: 10px;" />Trong một dự án cải tạo công viên, người ta thiết kế một quảng trường hình vuông lớn bằng cách ghép khít \\(4\\) thảm cỏ hình chữ nhật giống hệt nhau bao quanh một bồn hoa hình vuông ở chính giữa (như hình vẽ). Biết mỗi thảm cỏ hình chữ nhật có chu vi là \\(22\\text{ m}\\) và tổng chi phí trải cỏ nhân tạo cho cả \\(4\\) thảm cỏ với đơn giá \\(200\\text{ nghìn đồng/m}^2\\) là \\(21\\text{ triệu đồng}\\). Độ dài cạnh của bồn hoa hình vuông ở chính giữa là</p>`,
         options: [
-            "\\(6\\text{ dm}\\).",
-            "\\(8\\text{ dm}\\).",
-            "\\(18\\text{ dm}\\).",
-            "\\(10\\text{ dm}\\)."
+            "\\(3\\text{ m}\\).",
+            "\\(4\\text{ m}\\).",
+            "\\(8\\text{ m}\\).",
+            "\\(16\\text{ m}\\)."
         ],
-        correctAnswer: 3,
+        correctAnswer: 1,
         score: 0.25
     },
     {
@@ -3266,12 +3266,12 @@ const part1Questions = [
     {
         id: 25,
         part: 1,
-        question: `Cho hai đa thức \\(A = 2x^2 - 3xy + y^2\\) và \\(B = x^2 - 5xy - 2y^2\\). Giá trị của đa thức \\(A - B\\) tại \\(x = 1\\) và \\(y = -2\\) là`,
+        question: `Cho hai đa thức \\(A = 3x^2y^2 + 2y - 1\\) và \\(B = 3x^2y^2 + 6xy^2 - 5y + 3\\). Biết đa thức \\(C\\) thỏa mãn \\(A - C = B\\). Khi viết \\(C\\) ở dạng thu gọn, bậc của \\(C\\) và hệ số của hạng tử có phần biến \\(xy^2\\) lần lượt là`,
         options: [
-            "\\(-7\\).",
-            "\\(9\\).",
-            "\\(13\\).",
-            "\\(15\\)."
+            "\\(3\\) và \\(6\\).",
+            "\\(3\\) và \\(-6\\).",
+            "\\(4\\) và \\(6\\).",
+            "\\(4\\) và \\(-6\\)."
         ],
         correctAnswer: 1,
         score: 0.25
@@ -3305,12 +3305,12 @@ const part1Questions = [
     {
         id: 28,
         part: 1,
-        question: `Trong cuộc khảo sát đầu năm học tại một trường THCS, ban tổ chức thu thập bốn loại thông tin về học sinh: mức độ hài lòng với thư viện (Rất hài lòng, Hài lòng, Bình thường, Chưa hài lòng); số quyển sách mượn trong tháng; thời gian tự học mỗi tuần (giờ) và khoảng cách từ nhà đến trường (km). Thông tin nào sau đây là dữ liệu định tính?`,
+        question: `Trong cuộc khảo sát đầu năm học tại một trường THCS, ban tổ chức thu thập bốn loại thông tin về học sinh: mức độ hài lòng với thư viện (Rất hài lòng, Hài lòng, Bình thường, Chưa hài lòng); số quyển sách mượn trong tháng; thời gian tự học mỗi tuần và khoảng cách từ nhà đến trường. Thông tin nào sau đây là dữ liệu định tính?`,
         options: [
             "Mức độ hài lòng với thư viện.",
             "Số quyển sách mượn trong tháng.",
-            "Thời gian tự học mỗi tuần (giờ).",
-            "Khoảng cách từ nhà đến trường (km)."
+            "Thời gian tự học mỗi tuần.",
+            "Khoảng cách từ nhà đến trường."
         ],
         correctAnswer: 0,
         score: 0.25
@@ -4327,7 +4327,7 @@ const part1Questions = [
         function handlePasswordSubmit(e) {
             e.preventDefault();
             const pass = document.getElementById("input-password").value;
-            if (pass === "111226") {
+            if (pass === "512905") {
                 document.getElementById("password-error").classList.add("hidden");
                 goToSection(2);
             } else {
